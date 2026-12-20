@@ -1,5 +1,19 @@
 [
   {
+    "id": "proyecto-1797792096463",
+    "title": "Foliador PDF – Sistema de Numeración Documental",
+    "description": "Aplicación de escritorio desarrollada para automatizar la foliación de documentos PDF y Word. Permite personalizar la numeración ascendente o descendente, posición, tipografía, tamaño, color y formato de los folios, con vista previa interactiva y edición individual por página.",
+    "category": "sistemas",
+    "technologies": "Python-PyMuPDF-Cryptography-PyWin32",
+    "images": [
+      "assets/proyectos/captura-1797792067581-54r3d.png",
+      "assets/proyectos/captura-1797792075134-l7osp.png",
+      "assets/proyectos/captura-1797792084128-2bx6w.png",
+      "assets/proyectos/captura-1797792091602-igxcl.png"
+    ],
+    "featured": true
+  },
+  {
     "id": "proyecto-1794695654569",
     "title": "Extractor de datos de Archivos PDF",
     "description": "Sistema en Python para automatizar la extracción y validación de datos de recibos PDF mediante OCR, con detección de duplicados, exportación a Excel, TXT y CSV, y auditoría de integridad SHA-256.",
@@ -195,20 +209,6 @@
       "https://res.cloudinary.com/dirukaz36/image/upload/v1728181432/imagen7_ngcsgd.webp",
       "https://res.cloudinary.com/dirukaz36/image/upload/v1728181432/imagen8_vrzgoh.webp",
       "https://res.cloudinary.com/dirukaz36/image/upload/v1728181431/imagen9_hqndme.webp"
-    ],
-    "featured": true
-  },
-  {
-    "id": "proyecto-1797792096463",
-    "title": "Foliador PDF – Sistema de Numeración Documental",
-    "description": "Aplicación de escritorio desarrollada para automatizar la foliación de documentos PDF y Word. Permite personalizar la numeración ascendente o descendente, posición, tipografía, tamaño, color y formato de los folios, con vista previa interactiva y edición individual por página.",
-    "category": "sistemas",
-    "technologies": "Python-PyMuPDF-Cryptography-PyWin32",
-    "images": [
-      "assets/proyectos/captura-1797792067581-54r3d.png",
-      "assets/proyectos/captura-1797792075134-l7osp.png",
-      "assets/proyectos/captura-1797792084128-2bx6w.png",
-      "assets/proyectos/captura-1797792091602-igxcl.png"
     ],
     "featured": true
   }
